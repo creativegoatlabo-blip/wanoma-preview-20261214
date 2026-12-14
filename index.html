@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fbfaf6">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="description" content="環の間（わのま）は、ふたりで結婚指輪をつくるための工房案内。土地や製法から工房を探し、素材、制作時間、お渡しまでの日数を見比べられます。">
+  <title>環の間｜わのま　手づくり結婚指輪の工房案内</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mon.svg">
+  <link rel="preload" as="font" href="assets/mincho.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">本文へ移動</a>
+<svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-mark" viewBox="0 0 24 24"><path d="M5.5 3h13v18L12 16.7 5.5 21Z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.9"/><path d="m16.3 16.3 5.5 5.5"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m4 4 16 16M4 20 20 4"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 5.5H4V20h14v-6M12 3h9v9m0-9L10 14"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><path d="M7 7h13v14H7zM4 16H2V2h13v2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 44 14"><path d="M1 8.5h41l-8-7" stroke-width="1.1" stroke-linecap="square"/></symbol>
+  <symbol id="i-areas" viewBox="0 0 80 66">
+    <path d="M2 47Q12 43 22 36l11-7 7 4m-15 9 17-10L57 21q10 11 20 16M6 51h31m-17 4h36m-13-4h27m-13-5h21M8 24h16m-8-4h8m-13 0H7m28-5h11m-6-4h11M12 43l20-10m-2 9 25-16m-6 9 8-6 13 8M9 28h5m23 31h8m4 0h12"/>
+    <path d="M20 24a7.8 7.8 0 1 0 4-9.7m-2.5 2 1-1M38 45l11-7 4 2 6-4 12 6"/>
+  </symbol>
+  <symbol id="i-craft" viewBox="0 0 80 66">
+    <g transform="rotate(39 38 33)"><path d="M33.8 21h8.4l-.6 15 .9 25q-4.5 2.5-9 0l.8-25zM33.8 9V6h8.4v3M22 8h5l6 1h10l8-1h6v14h-6l-8-1H33l-6 1h-5zM25 8v14M54 8v14m-15 3-.3 13 .7 18M22 11q16 2 35 0"/></g>
+    <g transform="rotate(-10 54 48)"><ellipse cx="55" cy="49" rx="16" ry="5.5"/><ellipse cx="55" cy="49" rx="13" ry="3.6"/><path d="M39 49v6a16 5.5 0 0 0 32 0v-6M46 57l2 1m13-1 4-.5"/></g>
+  </symbol>
+  <symbol id="i-pair" viewBox="0 0 80 66">
+    <g transform="rotate(-27 40 33)"><ellipse cx="31" cy="32" rx="17" ry="25"/><path d="M26 8c-16 9-14 44 2 48M35 8c14 9 14 38 0 48"/></g>
+    <g transform="rotate(27 40 33)"><ellipse cx="49" cy="32" rx="17" ry="25"/><path d="M44 8c-15 9-14 39 0 48M53 8c15 9 15 38 0 48"/></g>
+  </symbol>
+</svg>
+<header class="mast">
+  <nav aria-label="メイン" class="left-nav">
+    <button class="menu-icon" aria-label="メニューを開く" data-open="menu"><span></span><span></span></button>
+    <a href="#directory">工房を探す</a><a href="#journal">読みもの</a>
+  </nav>
+  <a class="wordmark" href="#top" aria-label="環の間 WANOMA わのま トップへ" translate="no">
+    <img src="assets/mon.svg" width="52" height="52" alt="">
+    <span>環<small>の</small>間<i>WANOMA</i></span>
+  </a>
+  <nav aria-label="サイト案内" class="right-nav">
+    <button data-open="about">環の間について</button>
+    <button data-open="saved" class="saved-link" aria-label="保存した工房"><svg aria-hidden="true"><use href="#i-mark"/></svg><span>保存した工房</span></button>
+    <button data-open="search" class="search-link" aria-label="工房と読みものを検索"><svg aria-hidden="true"><use href="#i-search"/></svg></button>
+  </nav>
+</header>
+<main id="main">
+  <section class="cover" aria-label="環の間の表紙" aria-roledescription="カルーセル" data-scene="0">
+    <div class="panoramas">
+      <picture class="on"><source media="(max-width: 680px)" srcset="assets/mobile.webp">
+        <img src="assets/porcelain.webp" width="1881" height="836" alt="木漏れ日の差す青磁の器に重なる、二本の結婚指輪" fetchpriority="high">
+      </picture>
+      <picture aria-hidden="true"><source media="(max-width: 680px)" srcset="assets/yubism.webp">
+        <img src="assets/yubi.webp" width="1881" height="836" alt="金の指輪の縁にやすりをかける職人の手元" fetchpriority="low">
+      </picture>
+      <picture aria-hidden="true"><source media="(max-width: 680px)" srcset="assets/kobosm.webp">
+        <img src="assets/kobo.webp" width="1881" height="836" alt="庭の青もみじを望む木の作業台と、並んだ二脚の椅子" fetchpriority="low">
+      </picture>
+    </div>
+    <div class="inscription">
+      <h1>手づくり結婚指輪の工房案内</h1>
+      <p class="verse" aria-live="polite"><span>ひとつの時を、</span><span>ふたつの指環に。</span></p>
+      <div class="signet" aria-hidden="true">環</div>
+    </div>
+    <div class="pager">
+      <button data-move="-1" aria-label="前の表紙"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <span id="current">01</span><span class="meter"></span><span>03</span>
+      <button data-move="1" aria-label="次の表紙"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+    <a href="#discover" class="scroll" aria-label="SCROLL　工房の探し方へ">SCROLL</a>
+  </section>
+  <nav aria-label="工房の探し方" id="discover" class="gateways">
+    <button data-open="areas">
+      <svg class="etching" aria-hidden="true"><use href="#i-areas"/></svg>
+      <span>地域から探す<small>Area</small></span>
+      <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+    </button>
+    <button data-open="methods">
+      <svg class="etching" aria-hidden="true"><use href="#i-craft"/></svg>
+      <span>製法から探す<small>Craft</small></span>
+      <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+    </button>
+    <button data-open="quiz">
+      <svg class="etching" aria-hidden="true"><use href="#i-pair"/></svg>
+      <span>ふたりの工房診断<small>Matching</small></span>
+      <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+    </button>
+  </nav>
+  <noscript><p>工房の検索や特集の閲覧には JavaScript を有効にしてください。</p></noscript>
+  <section class="feature" id="feature">
+    <div class="spread frame">
+      <div class="feature-art">
+        <a href="#story" class="image-link" aria-label="槌目の特集を読む"><img loading="lazy" width="1536" height="1024" src="assets/hammer.webp" alt="芯金に通した指輪に、金槌をそっと打ち下ろす手元"></a>
+        <div class="inset"><img src="assets/tsuchi.webp" width="1536" height="1024" alt="槌目を施した二本の金の指輪" loading="lazy"></div>
+      </div>
+      <div class="feature-copy">
+        <p class="kicker"><span>手仕事の特集</span><i>Vol. 01</i></p>
+        <h2>ひと打ちごとに、<br>光を宿す。</h2>
+        <p>金槌がつくる、小さなくぼみの連なり。<br>指を動かすたびにきらめく「槌目」には、<br>打つ人の手の癖が、そっと残ります。</p>
+        <a href="#story" class="advance">特集を読む<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+  <section class="frame block" id="directory">
+    <div class="section-head">
+      <div><p class="english">Ateliers</p><h2>工房を探す</h2></div>
+      <button class="advance" data-open="quiz">ふたりの工房診断<svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+    <form id="filters" class="filters">
+      <label><select name="area" aria-label="地域を選ぶ"></select><svg aria-hidden="true"><use href="#i-down"/></svg></label>
+      <label><select name="how" aria-label="製法を選ぶ"></select><svg aria-hidden="true"><use href="#i-down"/></svg></label>
+      <label><select name="wish" aria-label="こだわりを選ぶ"></select><svg aria-hidden="true"><use href="#i-down"/></svg></label>
+      <label><svg aria-hidden="true"><use href="#i-search"/></svg><input type="search" name="q" maxlength="64" autocomplete="off" placeholder="工房名・地名など…" aria-label="工房をキーワードで絞り込む"></label>
+    </form>
+    <div class="filter-heading">
+      <p id="found" aria-live="polite"></p><button class="textlink" id="reset" hidden>条件をクリア</button>
+    </div>
+    <div id="list"></div>
+    <button id="show-more" class="outline" hidden></button>
+  </section>
+  <section class="reading block" id="journal">
+    <div class="frame">
+      <div class="section-head">
+        <div><p class="english">Journal</p><h2>読みもの</h2></div>
+        <div id="categories" class="categories" role="group" aria-label="読みものの分類"></div>
+      </div>
+      <div id="stories"></div>
+      <button id="read-more" class="outline" hidden>読みものをもっと見る</button>
+    </div>
+  </section>
+  <section class="about block frame" id="about">
+    <img width="64" height="64" alt="" src="assets/mon.svg">
+    <h2>環の間について</h2>
+    <p>指輪を叩く音。隣で磨く、あの人の手元。<br>何年たっても、指輪をふと眺めれば、<br>ふたりで過ごした工房の空気を思い出せるように。</p>
+    <p>環の間は、結婚指輪を自分たちの手で<br>仕立てられる、全国の工房をご紹介します。</p>
+    <button class="advance" data-open="about">名に込めた想い<svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+  </section>
+</main>
+<footer>
+  <div class="frame">
+    <div class="colophon">
+      <a href="#top" class="wordmark" translate="no" aria-label="環の間 WANOMA トップへ"><img width="52" height="52" src="assets/mon.svg" alt=""><span>環<small>の</small>間<i>WANOMA</i></span></a>
+      <nav aria-label="フッター">
+        <a href="#directory">工房を探す</a><a href="#journal">読みもの</a><button data-open="saved">保存した工房</button><button data-open="partners">工房・ブランドの方へ</button>
+      </nav>
+      <a class="to-top" href="#top" aria-label="ページの先頭へ"><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="credits">
+      <a target="_blank" rel="noopener" href="https://madey.jp/contact/">お問い合わせ</a>
+      <a target="_blank" rel="noopener" href="https://madey.jp/privacy/">プライバシーポリシー</a>
+      <button data-open="notes">掲載情報と写真について</button>
+      <small>© 株式会社トライブメディア</small>
+    </div>
+  </div>
+</footer>
+<dialog id="panel" aria-labelledby="panel-title">
+  <div class="bar">
+    <button id="back"><svg aria-hidden="true"><use href="#i-arrow"/></svg>戻る</button>
+    <button class="dismiss" data-close aria-label="閉じる"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <div id="panel-body"></div>
+  <div class="notice" id="message" role="status"></div>
+</dialog>
+</body>
+</html>

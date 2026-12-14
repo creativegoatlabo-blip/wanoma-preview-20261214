@@ -1,0 +1,38 @@
+/* Hallmark · macrostructure: Long Document · tone: editorial · anchor hue: celadon · theme: porcelain, gold and celadon · enrichment: photographic triptych */
+@font-face{font-family:Zen;src:url("assets/mincho.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Roman;src:url("assets/roman.woff2") format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:Text;src:url("assets/sans.woff2") format("woff2");font-weight:400 550;font-display:swap}
+:root{
+  color-scheme:light;
+  --color-paper:#fbfaf6;
+  --color-porcelain:#fefdf9;
+  --color-celadon:#eaece5;
+  --color-wash:#f2f1e9;
+  --color-ink:#293933;
+  --color-pine:#304b42;
+  --color-action:#456459;
+  --color-lightink:#56625a;
+  --color-gold:#806235;
+  --color-brass:#a37f45;
+  --color-seal:#9e4f3a;
+  --color-rule:#d7d5c8;
+  --color-seam:#c3c7ba;
+  --color-white:#fffefa;
+  --color-focus:#a95b2b;
+  --font-display:Zen,"Yu Mincho","Hiragino Mincho ProN",serif;
+  --font-book:Roman,Georgia,serif;
+  --font-body:Text,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+  --text-body:15px;
+  --text-small:13px;
+  --text-fine:12px;
+  --text-heading:clamp(28px,2.6vw,42px);
+  --space-edge:max(clamp(22px,5.2vw,108px),env(safe-area-inset-left));
+  --space-section:clamp(76px,8.5vw,148px);
+  --space-gutter:clamp(22px,7.6vw,160px);
+  --space-flow:clamp(23px,2.7vw,50px);
+  --ease-silk:cubic-bezier(.2,.68,.23,1);
+  --dur-normal:300ms;
+  --dur-slow:920ms;
+  --rule-fine:1px solid var(--color-rule);
+  --header:clamp(78px,6.45vw,104px);
+}
