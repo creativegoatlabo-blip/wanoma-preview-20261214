@@ -159,15 +159,7 @@
 .special:hover h3{color:var(--color-gold)}
 .special:hover{color:inherit}
 .special:hover img{transform:scale(1.04)}
-.motif{position:relative;display:grid;place-items:center;aspect-ratio:2.24;background:#f8f7ef}
-.motif svg{width:24%;min-width:48px}
-.motif:after,.motif:before{position:absolute;content:"";width:12%;height:1px;background:#c2ab84;top:50%;opacity:.66}
-.motif:before{left:14%}.motif:after{right:14%}
-.entry:nth-child(even) .motif{background:#e5e5d8}
-.entry:nth-child(3n) .motif{background:#e6e0d3}
-.entry:hover .motif svg{transform:translateY(-4px)}
-#panel .motif{margin-top:22px;aspect-ratio:3.25}
-#panel .motif svg{width:18%}
+#panel[data-kind="reading"] .banner img{aspect-ratio:3/2}
 .brief{display:grid;grid-template-columns:42% auto;align-items:center;gap:9%;padding-block:clamp(62px,6.5vw,120px)}
 .brief h2{font-size:clamp(25px,2.3vw,40px);margin-bottom:.6em}
 .subpage{min-height:60vh}
@@ -284,8 +276,6 @@
   .special .image-link{aspect-ratio:1.6;margin-bottom:24px}
   .special h3{font-size:24px}
   .special .advance,.brief .advance{margin-top:14px}
-  .entry .motif{width:100%;aspect-ratio:1.1}
-  .entry .motif:before,.entry .motif:after{display:none}
   .brief{display:flex;flex-direction:column;align-items:flex-start;gap:20px;padding-block:48px}
   .brief img{max-width:79%;margin-inline:auto}
   .brief h2{font-size:23px}

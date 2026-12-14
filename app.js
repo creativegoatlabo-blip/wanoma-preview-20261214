@@ -193,14 +193,15 @@ if (isFind) {
   form.addEventListener("submit",e=>{e.preventDefault();changeFilters();fields.q.blur();});
   $("#reset").onclick=()=>selectFilter();
 }
-const illustrations=["craft","metal","areas","letter","pair","stone"];
-function motif(i){return `<div class="motif">${icon(illustrations[i],"etching")}</div>`;}
+function articlePhoto({file, width, height, alt, focus = "center"}, loading = "lazy") {
+  return `<img src="assets/${file}.webp" width="${width}" height="${height}" loading="${loading}" alt="${alt}" style="object-position:50% ${focus}">`;
+}
 function updateJournal() {
   $("#categories").innerHTML = categories.map(c=>`<button data-category="${c}" aria-pressed="${category===c}">${c}</button>`).join("");
   $(".special").hidden=category!=="すべて"&&category!=="作り方";
   const set = articles.filter(a => category===categories[0] || a.category===category);
   $("#stories").innerHTML = set.slice(0,allArticles ? set.length : 3).map(a =>
-    `<article class="entry">${motif(articles.indexOf(a))}
+    `<article class="entry"><div class="image-link">${articlePhoto(a.photo)}</div>
      <div><p class="small">${a.category}</p><h3><a href="#reading-${articles.indexOf(a)+1}">${a.title}</a></h3></div></article>`
   ).join("");
   $("#read-more").hidden = set.length<=3;
@@ -348,7 +349,7 @@ function updateQuiz(move=true) {
 function reading(a, i) {
   const related = [1,2,5,0,1,3][i];
   return `<p class="eyebrow">${a.category}</p>${header("Journal", a.title)}
-    ${motif(i)}
+    <div class="banner">${articlePhoto(a.photo, "eager")}</div>
     <p class="intro">${a.intro}</p>
     ${a.body.map(p=>`<p class="prose">${p}</p>`).join("")}
     <div class="endnote">${ext(a.url,"関連記事を読む（メイデ）")}</div>
@@ -374,7 +375,7 @@ const partners = () => `${header("For ateliers","工房・ブランドの方へ"
 const notes = () => `${header("Editorial notes","掲載情報と写真について")}
   <p class="narrative">「トワノワ」は株式会社トライブメディアが運営する「メイデ」のリニューアル案です。工房の公式サイトなどで公開されている情報をもとに編集しています。掲載は各社による監修や提携を示すものではありません。</p>
   <p class="narrative">掲載情報は2026年12月14日時点のものです。素材の相場やオプションによって料金や受け取り時期が変わります。ご予約に際しては各工房の公式サイトをご確認ください。</p>
-  <p class="narrative">工房の写真には各ブランドからの提供素材を使っています。読みものの特集「ひと打ちごとに、光を宿す。」の写真はAIによるイメージです。</p>
+  <p class="narrative">工房の紹介には各ブランドからの提供写真を、読みものには「メイデ」に掲載された写真を使用しています。特集「ひと打ちごとに、光を宿す。」の写真はAIによるイメージです。</p>
   <p class="narrative">保存した工房はお使いのブラウザ内に記録されます。診断への回答は外部に送信されません。</p>
   ${askBrand}`;
 const screens = {menu,saved,search,story,notes,partners};
