@@ -24,6 +24,7 @@
 .active .banner-copy{transform:none}
 .eyeline{color:var(--color-gold);display:flex;align-items:center;gap:1em;letter-spacing:.175em;font-size:clamp(14px,1.03vw,20px)}
 .eyeline:before{content:"";width:2.7em;height:1px;background:var(--color-brass)}
+.banner-item[href="about.html"] .eyeline{letter-spacing:.07em;font-size:clamp(12px,1.03vw,20px)}
 .banner-copy h2{font-size:clamp(36px,3.25vw,70px);letter-spacing:.09em;line-height:1.55;margin:.45em 0 .4em}
 .banner-copy h2+p,.portfolio-body>p:not(.english,.eyeline),.special h3+p,.brief p:not(.english){font-size:clamp(15px,1.13vw,20px);letter-spacing:.09em;line-height:2.13}
 .banner-link{display:inline-flex;align-items:center;justify-content:space-between;gap:2.6em;border-bottom:1px solid var(--color-brass);font-size:clamp(15px,1.17vw,22px);line-height:1.6;letter-spacing:.11em;margin-top:1.8em;padding:8px .15em 13px}
@@ -77,6 +78,7 @@
 }
 @media(min-width:681px) and (max-width:790px){
   .photograph>img{object-position:49% 55%}
+  .banner-item[href="about.html"] .eyeline:before{display:none}
   .banner-copy h2+p{font-size:13px;letter-spacing:0}
   .banner-copy h2{font-size:29px}
   .editions{left:54.75%;right:.8%}
@@ -209,6 +211,7 @@
 [data-kind=brand] .eyebrow{margin-bottom:1.4em}
 .about-spread,.quiz-flow{display:grid;grid-template-columns:47% 45%;align-items:center;gap:8%;padding:42px 0 var(--space-section)}
 .about-spread img{width:100%}
+.about-spread p span{display:inline-block}
 .about-spread p:not(.english),.about-options p{margin-top:1.5em;line-height:2.22}
 .about-options{padding:clamp(60px,7vw,110px) 0;text-align:center;background:var(--color-celadon)}
 .about-options h2{font-size:clamp(24px,2.1vw,34px)}

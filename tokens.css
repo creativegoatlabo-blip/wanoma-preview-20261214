@@ -1,5 +1,5 @@
 /* Hallmark · macrostructure: Long Document · tone: editorial · anchor hue: celadon · theme: porcelain, gold and celadon · enrichment: photographic triptych */
-@font-face{font-family:Zen;src:url("assets/mincho.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Zen;src:url("assets/mincho.woff2?v=20261215a") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Roman;src:url("assets/roman.woff2") format("woff2");font-weight:300 700;font-display:swap}
 @font-face{font-family:Text;src:url("assets/sans.woff2") format("woff2");font-weight:400 550;font-display:swap}
 :root{
