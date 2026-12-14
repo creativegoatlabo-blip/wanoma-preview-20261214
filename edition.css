@@ -12,13 +12,12 @@
 .banner-item:focus-visible{outline-offset:-4px}
 .banner-item.active{opacity:1;z-index:1;pointer-events:auto}
 .banner-item:hover{color:var(--color-ink)}
-.banner-item:after{content:"";position:absolute;top:-20px;right:-2.5vw;width:clamp(112px,14vw,290px);aspect-ratio:1.35;background:url('assets/sprig.svg') no-repeat center/contain;opacity:.56;transform:rotate(163deg);pointer-events:none}
 .scene{height:100%;position:relative;width:100%;min-height:0}
 .photograph>img{height:100%;object-fit:cover;width:100%;object-position:50% 55%}
 .detail-print{position:absolute;width:26.4%;bottom:7%;right:-8.5%;padding:7px;background:var(--color-porcelain);box-shadow:2px 6px 21px #4133190e;transition:transform .6s var(--ease-silk)}
 .detail-print img{width:100%;aspect-ratio:1}
 .engraving{display:grid;place-items:center;background:#e7ede5}
-.engraving img{height:86%;width:92%;object-fit:contain}
+.engraving img{height:82%;width:86%;object-fit:contain}
 .banner-item:nth-child(3) .scene{background:#eee9da}
 .banner-item:nth-child(3){background:var(--color-porcelain)}
 .banner-copy{position:relative;padding-left:var(--air);margin-bottom:3.8vw;z-index:2;transition:transform .84s var(--ease-silk);transform:translateX(9px)}
@@ -73,7 +72,6 @@
   .right-nav a,.left-nav a{display:none}
   .right-nav{gap:8px}
   .mast .saved-link{margin-right:0}
-  .banner-item:after{right:-5%;top:-17px}
   .banner-copy{margin-bottom:48px}
   .banner-link{font-size:14px}
 }
@@ -92,9 +90,9 @@
   .banners{height:calc(var(--height) + clamp(255px,66vw,292px))}
   .banner-item{display:block}
   .scene{height:var(--height)}
+  .engraving img{height:87%;width:91%}
   .photograph>img{object-position:center 53%}
   .detail-print{width:clamp(95px,28vw,147px);padding:4px;bottom:-24%;right:var(--space)}
-  .banner-item:after{display:none}
   .banner-copy{padding:26px var(--space) 0;margin:0}
   .eyeline{font-size:12px;letter-spacing:.12em;gap:.8em}
   .eyeline:before{width:2em}
